@@ -1,0 +1,11 @@
+module.exports = {
+
+BOT_TOKEN: "PASTE_YOUR_BOT_TOKEN",
+
+OWNER_ID: 8273219855,
+
+CHANNEL_ID: -1003847392327,
+
+CHANNEL_LINK: "https://t.me/+8OrdNVk3OethY2Nl"
+
+}
